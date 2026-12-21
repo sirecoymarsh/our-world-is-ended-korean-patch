@@ -35,7 +35,7 @@ Steam판 「Our World Is Ended.」 본편을 한국어로 바꿉니다.
 - 이미 BepInEx 5 를 쓰고 있다면 풀기 전에 winhttp.dll, doorstop_config.ini, BepInEx\core 폴더를
   따로 보관해 두었다가, 제거한 뒤 되돌려 놓으세요.
 - 스위치 추가 이야기(Plus 에피소드 8화)까지 함께 적용하려면 별도의
-  「플러스 한국어 패치(OurWorldIsEnded_PlusKorean_1.0.zip)」를 사용해 주세요
+  「플러스 한국어 패치(OurWorldIsEnded_PlusKorean_1.0_fix1.zip)」를 사용해 주세요
   (이 본편 패치를 넣었던 폴더라면 먼저 제거한 뒤 플러스 통합 패치를 풀어 주세요).
 - 한국어 파일을 읽지 못하면 알림창을 띄우고 원래 언어로 시작합니다. 이 ZIP을 다시 풀어 덮어써
   주세요. Steam 업데이트로 게임이 바뀌면 동작하지 않을 수 있습니다.

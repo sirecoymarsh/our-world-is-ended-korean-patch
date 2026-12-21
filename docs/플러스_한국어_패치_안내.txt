@@ -1,4 +1,14 @@
-﻿Our World Is Ended. 플러스 한국어 패치 1.0
+﻿Our World Is Ended. 플러스 한국어 패치 1.0 수정판
+
+■ 이미 플러스 한국어 통합 패치 1.0을 설치했다면
+게임을 종료하고 OurWorldIsEnded_PlusKorean_1.0_fix1_update.zip만
+OurWorldIsEnded.exe가 있는 게임 폴더에 풀어 덮어쓰세요.
+기존 세이브가 유지되며 스위치 데이터는 다시 변환하지 않아도 됩니다.
+
+■ 플러스를 처음 설치한다면
+OurWorldIsEnded_PlusKorean_1.0_fix1.zip에 수정 사항이 포함되어 있습니다.
+아래 순서대로 설치하세요.
+
 Steam판 「Our World Is Ended.」에 스위치 국내판 「JUDGEMENT 7」의 플러스 내용
 (추가 이야기 8화·추가 음성·플러스 영상)을 얹고, 전체를 한국어로 바꾸는 패치입니다.
 본편과 추가 이야기의 대사·선택지, 메뉴, 용어집·플로 차트·감상실, 그림 속 글자,

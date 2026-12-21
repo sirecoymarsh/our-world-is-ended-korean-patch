@@ -1,6 +1,6 @@
 # 우리들의 세계는 끝나 있다. (Our World Is Ended.) 한국어 패치
 
-**[최신 릴리즈 페이지 (Releases)](https://github.com/sirecoymarsh/our-world-is-ended-korean-patch/releases)** · 목적에 맞는 패치 하나를 골라 내려받으세요.
+**공개 다운로드는 아래 Transfer.it 링크를 사용해 주세요.** GitHub 저장소와 릴리스는 비공개입니다.
 
 Steam판 **「Our World Is Ended.」** (Steam 빌드 `3863335`)를 위한 비공식 한국어 패치입니다. **스위치 롬 없이 바로 쓰는 Steam 본편 전용 패치**와, 보유한 Nintendo Switch 국내판 「JUDGEMENT 7」 롬을 변환해 추가 이야기 8화까지 함께 즐기는 **플러스 통합 한국어 패치** 두 가지를 나란히 제공합니다.
 
@@ -8,12 +8,14 @@ Steam판 **「Our World Is Ended.」** (Steam 빌드 `3863335`)를 위한 비공
 
 ## 어떤 파일을 받으면 되나요?
 
-두 패치는 같은 폴더에 겹쳐 설치할 수 없습니다. 아래 표에서 원하는 판 **하나만** 받아 적용하세요.
+Steam 본편 전용과 플러스 통합판 중 하나를 선택하세요. 플러스 한국어 통합 패치 1.0을 이미 설치했다면 **업데이트만** 받으세요.
 
-| 패치 종류 | 파일 이름 · 크기 | 필요한 것 | 다운로드 위치 |
-| --- | --- | --- | --- |
-| **Steam 본편 한국어 패치** *(스위치 롬 불필요)* | `OurWorldIsEnded_Korean_1.0.zip` (1.30 GB) | Steam판 *Our World Is Ended.* | [GitHub 릴리즈 페이지](https://github.com/sirecoymarsh/our-world-is-ended-korean-patch/releases) · [Transfer.it 미러](https://transfer.it/t/mYcv3b4VEDCT) |
-| **플러스 한국어 통합 패치** *(Steam + Switch 추가 이야기 8화)* | `OurWorldIsEnded_PlusKorean_1.0.zip` (2.15 GB) | Steam판 + 자기 Switch 「JUDGEMENT 7」 롬(`.nsp`/`.xci` 또는 `romfs`)과 `prod.keys` | [Transfer.it 다운로드](https://transfer.it/t/11LM3XgXHb5D) *(2 GiB 초과로 Transfer.it 제공)* |
+| 설치 상태 | 다운로드 | 크기 | 필요한 것 |
+| --- | --- | ---: | --- |
+| 플러스 1.0 설치 완료 | [플러스 1.0 수정판 업데이트](https://transfer.it/t/NCVnSaozGR7J) | 115 KB | 기존 플러스 한국어 통합 패치 |
+| 플러스 신규 설치 | [플러스 1.0 수정판 전체](https://transfer.it/t/c5DDvLhT0JhB) | 2.31 GB | Steam판과 보유한 Switch판 「JUDGEMENT 7」 |
+| Steam 본편만 설치 | [Steam 본편 한국어 패치 1.0](https://transfer.it/t/mYcv3b4VEDCT) | 1.39 GB | Steam판 |
+
 
 > 이미 본편 패치를 넣었던 폴더에 플러스 통합 패치를 적용하려면(또는 그 반대), 먼저 기존 폴더의 제거 배치 파일로 지운 뒤 새 ZIP을 풀어 주세요.
 
@@ -42,7 +44,17 @@ Steam판 **「Our World Is Ended.」** (Steam 빌드 `3863335`)를 위한 비공
 
 ---
 
-## 2. 플러스 한국어 통합 패치 (`OurWorldIsEnded_PlusKorean_1.0.zip`)
+## 2. 플러스 한국어 통합 패치 1.0 수정판
+
+처음 실행할 때 시스템 설정을 저장할 폴더를 미리 만듭니다. 종료 확인창과 잠긴 저장 파일 경고에 빠져 있던 본문도 한국어로 표시됩니다.
+
+### 이미 플러스 한국어 통합 패치 1.0을 설치했다면
+
+게임을 종료한 뒤 [업데이트 ZIP](https://transfer.it/t/NCVnSaozGR7J)만 `OurWorldIsEnded.exe`가 있는 폴더에 풀어 같은 이름의 파일을 덮어쓰세요. 기존 세이브는 유지되며 스위치 데이터를 다시 변환할 필요가 없습니다.
+
+### 플러스를 처음 설치한다면
+
+[전체 설치 ZIP](https://transfer.it/t/c5DDvLhT0JhB)에 이번 수정이 포함되어 있습니다. 업데이트를 따로 적용할 필요가 없습니다.
 
 Steam판에 Switch 국내판 「JUDGEMENT 7」의 플러스 요소(**추가 이야기 8화·타티아나 국내판 음성·플러스 오프닝/엔딩·용어집·플로 차트**)를 이식(`J7 Plus 1.0.1`)하고 전체를 한국어로 바꾸는 통합 패치입니다. 추가 이야기의 대본과 음성은 보유한 스위치 롬에서 한 번 변환해 생성하며, 패치 ZIP에는 원본 롬·키 파일이 들어 있지 않습니다.
 
@@ -92,10 +104,11 @@ Steam판에 Switch 국내판 「JUDGEMENT 7」의 플러스 요소(**추가 이�
 | 파일 이름 | 바이트 | SHA-256 |
 | --- | ---: | --- |
 | `OurWorldIsEnded_Korean_1.0.zip` | 1,390,542,752 | `b0489a1763c129762195e2bbd18c01d9ef95c0b2f6980dca95dcd9311a17ebe0` |
-| `OurWorldIsEnded_PlusKorean_1.0.zip` | 2,308,685,760 | `6d7028e5a262973a3564f505a2d6298c1027cf66f4cdcc058fec434cc76ac2ff` |
+| `OurWorldIsEnded_PlusKorean_1.0_fix1_update.zip` | 115,484 | `486a33e7ac9a0122f3fdcd693e6451ff4d7b81da8aa90d68d1315623395599b4` |
+| `OurWorldIsEnded_PlusKorean_1.0_fix1.zip` | 2,308,686,334 | `608256400c946f27fc5de8458c5e248de290df5d4d40603d53ebd79506fc9e33` |
 
 ## 권리 고지 및 참고
 
 - 게임 본편 파일, Nintendo Switch 롬, 복호화 키(`prod.keys`), 개인 세이브 데이터는 배포 파일에 포함되지 않습니다. 원작의 모든 권리는 각 권리자에게 있습니다.
 - 함께 포함된 BepInEx 5.4.21 등 제3자 구성 요소의 라이선스는 각 ZIP 안의 `THIRD-PARTY-NOTICES.txt`에서 확인할 수 있습니다.
-- [Steam 공식 상점 (Our World Is Ended.)](https://store.steampowered.com/app/940650/) · [GitHub 릴리즈 페이지](https://github.com/sirecoymarsh/our-world-is-ended-korean-patch/releases)
+- [Steam 공식 상점 (Our World Is Ended.)](https://store.steampowered.com/app/940650/) · [비공개 GitHub 릴리스](https://github.com/sirecoymarsh/our-world-is-ended-korean-patch/releases)
