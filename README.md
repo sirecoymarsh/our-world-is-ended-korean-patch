@@ -1,20 +1,19 @@
-# 우리들의 세계는 끝나 있다. (Our World Is Ended.) 한국어 패치
+# 우리들의 세계는 끝나 있다. (Our World Is Ended.) 한국어 패치 & Switch→PC 포팅 도구
 
-**공개 다운로드는 아래 Transfer.it 링크를 사용해 주세요.** GitHub 저장소와 릴리스는 비공개입니다.
-
-Steam판 **「Our World Is Ended.」** (Steam 빌드 `3863335`)를 위한 비공식 한국어 패치입니다. **스위치 롬 없이 바로 쓰는 Steam 본편 전용 패치**와, 보유한 Nintendo Switch 국내판 「JUDGEMENT 7」 롬을 변환해 추가 이야기 8화까지 함께 즐기는 **플러스 통합 한국어 패치** 두 가지를 나란히 제공합니다.
+Steam판 **「Our World Is Ended.」** (Steam 빌드 `3863335`)를 위한 비공식 한국어 패치(본편 전용 / 플러스 통합)와, **Steam판 없이 보유한 일본 Switch판 「JUDGEMENT 7」 원본만으로 독립 실행되는 한국어 Windows x64 PC판을 만드는 오프라인 포팅 도구**를 함께 제공합니다.
 
 ![우리들의 세계는 끝나 있다. 한국어 타이틀 화면](docs/screenshots/01_plus_title_start_ko.jpg)
 
 ## 어떤 파일을 받으면 되나요?
 
-Steam 본편 전용과 플러스 통합판 중 하나를 선택하세요. 플러스 한국어 통합 패치 1.0을 이미 설치했다면 **업데이트만** 받으세요.
+사용 환경에 맞춰 하나를 선택하세요. 플러스 한국어 통합 패치 1.0을 이미 설치했다면 **업데이트만** 받으세요.
 
-| 설치 상태 | 다운로드 | 크기 | 필요한 것 |
+| 사용 환경 | 다운로드 (Transfer.it) | 크기 | 필요한 것 |
 | --- | --- | ---: | --- |
-| 플러스 1.0 설치 완료 | [플러스 1.0 수정판 업데이트](https://transfer.it/t/NCVnSaozGR7J) | 115 KB | 기존 플러스 한국어 통합 패치 |
-| 플러스 신규 설치 | [플러스 1.0 수정판 전체](https://transfer.it/t/c5DDvLhT0JhB) | 2.31 GB | Steam판과 보유한 Switch판 「JUDGEMENT 7」 |
-| Steam 본편만 설치 | [Steam 본편 한국어 패치 1.0](https://transfer.it/t/mYcv3b4VEDCT) | 1.39 GB | Steam판 |
+| Steam 플러스 1.0 설치 완료 | [플러스 1.0 수정판 업데이트](https://transfer.it/t/NCVnSaozGR7J) | 115 KB | 기존 플러스 한국어 통합 패치 |
+| Steam 플러스 신규 설치 | [플러스 1.0 수정판 전체](https://transfer.it/t/c5DDvLhT0JhB) | 2.31 GB | Steam판과 보유한 Switch판 「JUDGEMENT 7」 |
+| Steam 본편만 설치 | [Steam 본편 한국어 패치 1.0](https://transfer.it/t/mYcv3b4VEDCT) | 1.39 GB | Steam판 (스위치 롬 불필요) |
+| **Switch → PC 단독 포팅** | **[JUDGEMENT 7 PC 포팅 도구 (오프라인)](https://transfer.it/t/WYI5jChxlJAT)** | **1.33 GiB** | **Steam 불필요 · 보유한 Switch 일본판 v0 (`01007D600CE9C000`)** |
 
 
 > 이미 본편 패치를 넣었던 폴더에 플러스 통합 패치를 적용하려면(또는 그 반대), 먼저 기존 폴더의 제거 배치 파일로 지운 뒤 새 ZIP을 풀어 주세요.
@@ -83,6 +82,28 @@ Steam판에 Switch 국내판 「JUDGEMENT 7」의 플러스 요소(**추가 이�
 
 ---
 
+## 3. Switch → Windows x64 단독 오프라인 포팅 도구 (`JUDGEMENT7-PC-Port-Tool-KR.zip`)
+
+Steam판이나 별도의 Switch 에뮬레이터 없이, 본인이 직접 보유한 일본 Switch판 **「JUDGEMENT 7 俺達の世界わ終っている。」** 본편 v0 (`01007D600CE9C000`)에서 바로 실행되는 한국어 Windows x64 PC판을 오프라인으로 생성합니다. ZIP 안에는 원본 게임 실행 코드, 원본 RomFS, `prod.keys`가 전혀 포함되지 않습니다.
+
+### 필요한 것
+- Windows 10/11 64비트 + Vulkan 지원 그래픽 카드
+- 본인 소유 일본 Switch판 **JUDGEMENT 7** 본편 v0 (`.nsp`/`.xci` + `prod.keys`, 또는 미리 추출한 `exefs`+`romfs` 폴더)
+- 작업 드라이브 여유 공간: 추출 폴더 입력 시 8 GB 이상 / NSP·XCI 입력 시 13 GB 이상
+
+### 사용 방법
+1. [JUDGEMENT7-PC-Port-Tool-KR.zip](https://transfer.it/t/WYI5jChxlJAT)을 새 폴더에 모두 풉니다.
+2. `JUDGEMENT 7 PC 포팅 도구.exe`를 실행하고 원본 파일(또는 폴더), 키 파일(NSP/XCI일 때만), 완성 폴더를 선택한 뒤 **「PC판 만들기」**를 누릅니다.
+3. 변환이 끝나면 **「게임 시작」**을 누르거나 완성 폴더의 `JUDGEMENT7.exe`를 실행합니다. 완성 후에는 이 도구와 원본 파일 없이 완성 폴더만으로 실행할 수 있습니다.
+
+### 주요 기능
+- **최신 한국어 오버레이 206개 + FFmpeg 영상 런타임 내장**: 본편·플러스 8화·엔딩 크레딧 소품/배경 교정, 글자 조각남·글자 누락 수정(`j7_glyph_atlas`) 반영
+- **편의 기능**: `F1` 조작 도움말, `F6` 감상 기록 설정(전체 개방/개방 취소/초기화/초기화 취소), `F8`/`F9` 순간 저장·불러오기, `F11` 전체 화면, 마우스 클릭·휠 조작 (`settings.txt`에서 개별 켜기/끄기 가능)
+
+[Switch → PC 포팅 도구 상세 안내](docs/스위치_PC_포팅_도구_안내.txt)
+
+---
+
 ## 주요 화면 및 조작 단축키
 
 | 플레이 화면 및 하단 단축키 표기 | 메뉴 화면 단축키 |
@@ -106,9 +127,10 @@ Steam판에 Switch 국내판 「JUDGEMENT 7」의 플러스 요소(**추가 이�
 | `OurWorldIsEnded_Korean_1.0.zip` | 1,390,542,752 | `b0489a1763c129762195e2bbd18c01d9ef95c0b2f6980dca95dcd9311a17ebe0` |
 | `OurWorldIsEnded_PlusKorean_1.0_fix1_update.zip` | 115,484 | `486a33e7ac9a0122f3fdcd693e6451ff4d7b81da8aa90d68d1315623395599b4` |
 | `OurWorldIsEnded_PlusKorean_1.0_fix1.zip` | 2,308,686,334 | `608256400c946f27fc5de8458c5e248de290df5d4d40603d53ebd79506fc9e33` |
+| `JUDGEMENT7-PC-Port-Tool-KR.zip` | 1,423,233,759 | `bb5b264e27d9e518dc294e7e7284aacb25c9da9aed04e6d34bb27902e6e9778c` |
 
 ## 권리 고지 및 참고
 
-- 게임 본편 파일, Nintendo Switch 롬, 복호화 키(`prod.keys`), 개인 세이브 데이터는 배포 파일에 포함되지 않습니다. 원작의 모든 권리는 각 권리자에게 있습니다.
-- 함께 포함된 BepInEx 5.4.21 등 제3자 구성 요소의 라이선스는 각 ZIP 안의 `THIRD-PARTY-NOTICES.txt`에서 확인할 수 있습니다.
-- [Steam 공식 상점 (Our World Is Ended.)](https://store.steampowered.com/app/940650/) · [비공개 GitHub 릴리스](https://github.com/sirecoymarsh/our-world-is-ended-korean-patch/releases)
+- 게임 본편 파일, Nintendo Switch 롬, 원본 게임 실행 코드, 복호화 키(`prod.keys`), 개인 세이브 데이터는 배포 파일에 포함되지 않습니다. 원작의 모든 권리는 각 권리자에게 있습니다.
+- 함께 포함된 BepInEx 5.4.21, Kirikae(MIT/Apache-2.0), FFmpeg, LLVM `rust-lld`, Python 3.11 Embeddable, `nsromexefs` 등 제3자 구성 요소의 라이선스는 각 ZIP 안의 `THIRD-PARTY-NOTICES.txt` 또는 `payload/licenses`에서 확인할 수 있습니다.
+- [Steam 공식 상점 (Our World Is Ended.)](https://store.steampowered.com/app/940650/) · [GitHub 릴리즈 페이지](https://github.com/sirecoymarsh/our-world-is-ended-korean-patch/releases)

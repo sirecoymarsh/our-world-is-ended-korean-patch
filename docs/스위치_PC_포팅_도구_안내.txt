@@ -1,0 +1,27 @@
+JUDGEMENT 7 우리들의 세계는 끝나 있다.
+Nintendo Switch(일본판 v0) → Windows x64 한국어 오프라인 포팅 도구 (v1.2)
+
+[이 도구는 무엇인가요?]
+- 본인이 직접 보유한 일본 Switch판 《JUDGEMENT 7 俺達の世界わ終っている。》(Title ID: 01007D600CE9C000, 본편 v0) 원본에서
+  Steam이나 Switch 에뮬레이터 없이 바로 실행되는 한국어 Windows x64 PC판을 오프라인으로 생성하는 도구입니다.
+- 이 배포 ZIP에는 Nintendo Switch 원본 게임 코드, RomFS 원본 데이터, 복호화 키(prod.keys)가 전혀 포함되지 않습니다.
+
+[필요한 것]
+1. Windows 10/11 64비트 + Vulkan 지원 그래픽 카드
+2. 본인이 직접 덤프한 일본 Switch판 JUDGEMENT 7 본편 v0:
+   - NSP 또는 XCI 파일 + 본인 Switch에서 추출한 prod.keys
+   - 또는 미리 추출해 둔 exefs + romfs 폴더 (이 경우 prod.keys 불필요)
+3. 드라이브 여유 공간: 추출 폴더 입력 시 8 GB 이상 / NSP·XCI 입력 시 13 GB 이상
+
+[사용 방법]
+1. 이 ZIP을 한글·공백이 과도하게 길지 않은 새 폴더에 모두 풀어 주세요.
+2. 「JUDGEMENT 7 PC 포팅 도구.exe」를 실행합니다.
+   (Windows SmartScreen 경고가 뜨면 「추가 정보」 → 「실행」을 눌러 주세요.)
+3. 01 게임 원본(파일 또는 폴더), 02 prod.keys(NSP/XCI일 때만), 03 완성 폴더를 선택한 뒤 「PC판 만들기」를 누릅니다.
+4. 변환이 끝나면 「게임 시작」을 누르거나 완성 폴더의 「JUDGEMENT7.exe」를 실행하세요.
+   완성 후에는 이 포팅 도구와 원본 파일 없이 완성 폴더만으로 실행할 수 있습니다.
+
+[포함된 오픈소스 및 라이선스]
+- Kirikae (MIT / Apache-2.0) — ARM64→x64 정적 재컴파일러 및 런타임 기반
+- FFmpeg (LGPL/GPL, payload/runtime 및 완성 폴더 runtime 참고)
+- LLVM rust-lld / Rust 표준 라이브러리 / Python 3.11 Embeddable / lz4 / nsromexefs (payload/licenses 참고)
